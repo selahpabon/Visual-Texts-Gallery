@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header {
+    font-family: "letter-gothic-std", monospace;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    text-align: center;
+    padding: 2rem;
+    margin-bottom: 5rem;
+
+    color: #f3dcb0;
+}
+
+h2 {
+    font-size: 1rem;
+    font-style: italic;
+}
+
+body {
+    font-family: "mrs-eaves", serif;
+    font-weight: 400;
+    font-style: normal;
+
+    background-color: #182245e4;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+    row-gap: 150px;
+
+    justify-items: center;
+    align-items: center;
+}
+
+.visualtext {
+    background-color: #db635d86;
+    border: 1px solid #f3dcb0;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 275px;
+    gap: 3px;
+
+    transition: all 0.3s ease;
+}
+
+.visualtext img {
+    width: 250px;
+    height: auto;
+    margin-bottom: 1rem;
+    border-radius: 11px;
+}
+
+.visualtext h3 {
+    font-size: 1rem;
+    font-style: normal;
+
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.visualtext p {
+    font-size: 0.75rem;
+}
+
+.visualtext h3,
+.visualtext p {
+    font-family: "letter-gothic-std", monospace;
+    font-weight: 400;
+    color: #f3dcb0;
+}
+
+/* FOOTER */
+footer {
+    font-family: "letter-gothic-std", monospace;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 0.5rem;
+    line-height: 1.5;
+    text-align: center;
+    padding: 2rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+
+    color: #f3dcb0;
+}
+
+footer a {
+    text-decoration: none;
+    color: #f3dcb0;
+    font-size: 1.1rem;
+
+    transition: all 0.3s ease;
+}
+
+footer p {
+    margin-top: 0.5rem;
+}
+
+.heart {
+    font-size: 0.9rem;
+}
+
+/* HOVER EFFECTS */
+
+.visualtext:hover {
+    transform: scale(1.2);
+    box-shadow: 3px 3px 5px #f3dcb0;
+}
+
+footer a:hover {
+    color: #ffc353;
+    text-shadow: 0.5px 0.5px 3px #c2b192;
+}
